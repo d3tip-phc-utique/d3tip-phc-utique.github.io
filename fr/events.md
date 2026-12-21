@@ -25,7 +25,7 @@ permalink: /fr/events/
 
 ### Journées d'études
 - **Dictionnaire et discours du développement durable & huitième journée mondiale des dictionnaires** (09/06/2026) · 720, ODG, Campus des Grands Moulins, Université Paris Cité, Paris, FRANCE · [Site de la JE](https://dico-et-d3.sciencesconf.org) · [Affiche](/assets/logos/JE_DICO-DISCOURS-DD.pdf)
-- **Développement durable, corpus et IA** (05/11/2026) · ESSECT, Tunis, TUNISIE (à venir)
+- **Développement durable, dictionnaire et intelligence artificielle (D3IA)** (05-06/11/2026) · ESSECT, Tunis, TUNISIE · [Site de la JE D3TIP]([https://dico-et-d3.sciencesconf.org](https://d3tip-phc-utique.github.io/fr/d3ia/)) · [Affiche](/assets/logos/D3IA_affiche_A2.pdf) 
 
 ### Séminaires
 - **Analyses, Discours, Argumentation (ADA) : approches numériques, linguistiques, didactiques et traductologiques** (06/02/2026, Arras) · Prédication, contrastif, culture · [Le programme](http://grammatica.univ-artois.fr/content/download/533/2036/file/1%20Affiche%20et%20programme%20séminaire%20doctoral%20ADA%20Pr%C3%A9dication,%20contrastif,%20culture_06-02-2026_LIEN_D%27INSCRIPTION.pdf)
